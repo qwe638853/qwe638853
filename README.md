@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">I’m **Wei-Li Lin**.  <br>I enjoy exploring **blockchain, DeFi, and validator infrastructure**, and I’m also interested in how **AI** can be combined with these technologies.</p>
+<p align="left">I’m WillyLin.  <br>I enjoy exploring **blockchain, DeFi, and validator infrastructure**, and I’m also interested in how **AI** can be combined with these technologies.</p>
 
 ###
 
